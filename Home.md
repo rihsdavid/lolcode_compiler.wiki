@@ -110,3 +110,5 @@ for x in range(x, y, -1):
     ...
 ```
 ## Lexem
+[[/img/lexem-lolcode.JPG|lexem img]]
+[lexem-lolcode.pds](file/lexem_lolcode.pdf)
